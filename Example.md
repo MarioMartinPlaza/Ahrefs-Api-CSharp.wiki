@@ -1,5 +1,5 @@
 ```
- AhrefsAuthentication ahrefsAuth = new AhrefsAuthentication("29a69e881487d7c81b5c2ddd3ac95ed6cd5c0f7e");
+ AhrefsAuthentication ahrefsAuth = new AhrefsAuthentication("29a69e88.....");
  AhrefsWrapper ahrefsWrapper = new AhrefsWrapper(ahrefsAuth, AhrefsEndpoints.ApiV2);
 
  AhrefsQuery ahrefQuery = new AhrefsQuery
